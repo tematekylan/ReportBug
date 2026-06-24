@@ -1,0 +1,39 @@
+Crée une application web de production nommée "ReportBug AI". L'interface doit être moderne, interactive, et conçue avec un design sombre (dark mode) haut de gamme (style Vercel ou Linear) avec des accents de couleur violet électrique (#6366f1), rouge pour les erreurs (#ef4444) et vert pour le code corrigé (#10b981).
+
+I. AUTHENTIFICATION
+- Page d'accueil : Formulaire de connexion moderne permettant l'accès via :
+  - Email / Mot de passe.
+  - OAuth : Boutons "Se connecter avec Google" et "Se connecter avec GitHub".
+
+II. STRUCTURE DU DASHBOARD (Sidebar à gauche, contenu au centre)
+1. SECTION : "DÉPÔT DU CODE"
+- Éditeur de code avancé avec numérotation de lignes. Inclure un exemple de code (JS ou Python) contenant des erreurs logiques.
+- Champ d'importation : "Analyser un projet GitHub" (accepte un lien URL, avec bouton "Cloner & Analyser").
+- Zone : "Instructions personnalisées pour l'IA" (ex: "Optimiser les fuites de mémoire").
+- Bouton : "Scanner le code" avec animation de chargement.
+
+2. SECTION : "RAPPORT D'ANALYSE"
+- Statistiques sous forme de badges animés : "Erreurs Critiques", "Failles de Sécurité", "Score de Santé".
+- Liste interactive : Chaque bug affiche un badge de sévérité, la ligne, et la description.
+
+3. SECTION : "RÉSOLUTION IA"
+- Vue comparative (Split screen) : Code erroné (rouge) vs Code corrigé (vert).
+- Boutons : "Appliquer la correction", "Auto-Fix Total" (avec animation de succès), et "Télécharger le code corrigé" (.js/.py).
+
+4. SECTION : "HISTORIQUE ET LOGS"
+- Tableau récapitulatif des scans passés (horodatage, langage, score).
+
+5. SECTION : "CONFIGURATION API"
+- Panneau sécurisé pour saisir les clés API : LLM (OpenAI/DeepSeek) et "Nano Banana" (Image).
+
+III. MODULE IA ET VISUALISATION (Cœur du projet)
+- Agent IA Assistant : Panneau latéral avec avatar animé (cercle lumineux palpitant) réagissant en temps réel.
+- Mode "Vulgarisation" : Bouton Toggle pour transformer les explications techniques en explications accessibles pour débutants.
+- Intégration Nano Banana :
+  - Lorsqu'un bug complexe est détecté, l'IA génère automatiquement un prompt pour Nano Banana afin de produire un schéma technique (blueprint) expliquant le problème d'architecture.
+  - Affichage : L'image générée s'affiche sous l'explication textuelle du bug.
+  - Action : Ajouter un bouton "Télécharger le schéma visuel" sous chaque image.
+
+IV. LOGIQUE TECHNIQUE ET SIMULATION
+- Architecture Interopérable : Le code doit être compatible avec le format d'API standard (OpenAI/DeepSeek).
+- Responsive : Interface parfaite sur PC et mobile.

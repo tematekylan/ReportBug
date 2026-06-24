@@ -1,0 +1,1 @@
+Analyze the debugging context and return structured JSON with root causes, explanation, steps, confidence, risks, and timeline.

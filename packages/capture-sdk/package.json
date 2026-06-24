@@ -1,0 +1,9 @@
+{
+  "name": "@reportbug/capture-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/reportbug-capture.js",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
